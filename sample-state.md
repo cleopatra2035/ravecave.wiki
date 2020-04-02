@@ -98,7 +98,7 @@
         id : 15,
         albumId: 12,
         authorId : 2,
-        content : "found this on a blog back in 2009/2010 solely because of the cover art"
+        content : "found this on a blog in 09/10 solely because of the cover art"
       },
       16 : {
         id : 16,
