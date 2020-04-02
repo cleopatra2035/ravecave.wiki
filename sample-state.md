@@ -92,19 +92,19 @@
         id : 14,
         albumId: 11,
         authorId : 1,
-        content : "Grateful Dead is the best band ever. Those who know, know. Nuff said."
+        content : "Grateful Dead is the best band ever."
       },
       15 : {
         id : 15,
         albumId: 12,
         authorId : 2,
-        content : "finding great lengths on a blog back in 2009/2010 solely because of the cover art was what opened me up to broken beat/4/4 music and it changed my life"
+        content : "found this on a blog back in 2009/2010 solely because of the cover art"
       },
       16 : {
         id : 16,
         albumId: 13,
         authorId : 3,
-        content : "big up MAH the real queen of england for changing my life forever by hosting Burial on the Breezeblock!!!!"
+        content : "big up MAH the real queen of england & the Breezeblock!!!!"
       }
     }
   },
