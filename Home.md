@@ -1,4 +1,4 @@
-Welcome to the ravecave wiki!
+Welcome to the Ravecave wiki!
 
 # Ravecave Design Documents
 Ravecave Live
