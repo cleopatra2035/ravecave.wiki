@@ -45,9 +45,8 @@
 * `album_id` references `albums`
 * index on `name`
 * index on `ord`
-* index on `[:album_id, :artist_id]`
-
-// We don't need a separate index for `album_id` or `artist_id` because the first index adds it for us.
+* index on `artist_id`
+* index on `album_id`
 ## comments
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
