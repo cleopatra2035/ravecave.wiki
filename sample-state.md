@@ -5,20 +5,17 @@
       1 : {
         id : 1,
         username : "cleopatra2035",
-        email : "cleopatra2035@gmail.com",
-        authoredCommentIds: [14]
+        email : "cleopatra2035@gmail.com"
       },
       2 : {
         id : 2,
         username : "greenvillain",
-        email : "geevee@gmail.com",
-        authoredCommentIds: [15]
+        email : "geevee@gmail.com"
       },
       3 : {
         id : 3,
         username : "quell",
-        email : "quellcristfalconer@gmail.com",
-        authoredCommentIds: [16]
+        email : "quellcristfalconer@gmail.com"
       }
     },
     artists : {
@@ -85,26 +82,6 @@
         ord : 7,
         artistId : 6,
         albumId: 13
-      }
-    },
-    comments : {
-      14 : {
-        id : 14,
-        albumId: 11,
-        authorId : 1,
-        content : "Grateful Dead is the best band ever."
-      },
-      15 : {
-        id : 15,
-        albumId: 12,
-        authorId : 2,
-        content : "found this on a blog in 09/10 solely because of the cover art"
-      },
-      16 : {
-        id : 16,
-        albumId: 13,
-        authorId : 3,
-        content : "big up MAH the real queen of england & the Breezeblock!!!!"
       }
     }
   },
